@@ -1,0 +1,14 @@
+{
+  "name": "@react-spring/mock-raf",
+  "version": "11.0.0-beta.0",
+  "private": true,
+  "description": "Vendored copy of mock-raf for react-spring tests",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ]
+}

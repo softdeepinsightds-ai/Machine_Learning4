@@ -1,0 +1,125 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended",
+    ":maintainLockFilesWeekly",
+    ":disablePeerDependencies",
+    ":labels(dependencies,kind: chore)"
+  ],
+  "rangeStrategy": "bump",
+  "automerge": true,
+  "minimumReleaseAge": "1 day",
+  "internalChecksFilter": "strict",
+  "rebaseWhen": "conflicted",
+  "separateMajorMinor": false,
+  "separateMultipleMajor": false,
+  "packageRules": [
+    {
+      "groupName": "react",
+      "matchPackageNames": [
+        "react",
+        "react-dom",
+        "@types/react",
+        "@types/react-dom"
+      ]
+    },
+    {
+      "groupName": "react-three",
+      "matchPackageNames": [
+        "@react-three/fiber",
+        "@react-three/drei",
+        "three",
+        "@types/three",
+        "three-stdlib"
+      ]
+    },
+    {
+      "groupName": "remix",
+      "matchPackageNames": ["@remix-run/**", "@vercel/remix"]
+    },
+    {
+      "groupName": "radix-ui",
+      "matchPackageNames": ["@radix-ui/**"]
+    },
+    {
+      "groupName": "vanilla-extract",
+      "matchPackageNames": ["@vanilla-extract/**"]
+    },
+    {
+      "groupName": "mdx",
+      "matchPackageNames": ["@mdx-js/**"]
+    },
+    {
+      "groupName": "remark-rehype",
+      "matchPackageNames": [
+        "unified",
+        "refractor",
+        "/^remark-/",
+        "/^rehype-/",
+        "/^hast-util-/",
+        "/^unist-util-/"
+      ]
+    },
+    {
+      "groupName": "docsearch",
+      "matchPackageNames": ["@docsearch/**"]
+    },
+    {
+      "groupName": "supabase",
+      "matchPackageNames": ["@supabase/**"]
+    },
+    {
+      "groupName": "vercel",
+      "matchPackageNames": ["@vercel/analytics"]
+    },
+    {
+      "groupName": "changesets",
+      "matchPackageNames": ["@changesets/**"]
+    },
+    {
+      "groupName": "commitlint",
+      "matchPackageNames": ["@commitlint/**"]
+    },
+    {
+      "groupName": "vitest",
+      "matchPackageNames": [
+        "vitest",
+        "@vitest/**",
+        "vitest-browser-react",
+        "playwright"
+      ]
+    },
+    {
+      "groupName": "oxc",
+      "matchPackageNames": ["oxlint", "oxfmt"]
+    },
+    {
+      "groupName": "build-tooling",
+      "matchPackageNames": ["tsup", "turbo", "@swc/core"]
+    },
+    {
+      "groupName": "vite",
+      "matchPackageNames": ["vite", "@vitejs/**", "vite-tsconfig-paths"]
+    },
+    {
+      "groupName": "typescript",
+      "matchPackageNames": ["typescript"]
+    },
+    {
+      "groupName": "lodash",
+      "matchPackageNames": [
+        "lodash-move",
+        "/^lodash\\./",
+        "/^@types\\/lodash\\./"
+      ]
+    },
+    {
+      "groupName": "use-gesture",
+      "matchPackageNames": ["@use-gesture/react", "react-use-gesture"]
+    },
+    {
+      "matchUpdateTypes": ["major"],
+      "addLabels": ["major-update"]
+    }
+  ]
+}

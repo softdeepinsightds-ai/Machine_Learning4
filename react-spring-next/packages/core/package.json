@@ -1,0 +1,63 @@
+{
+  "name": "@react-spring/core",
+  "version": "11.0.0-beta.1",
+  "type": "module",
+  "module": "./dist/react-spring_core.modern.mjs",
+  "types": "./dist/react-spring_core.modern.d.mts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "types": "./dist/react-spring_core.modern.d.mts",
+      "default": "./dist/react-spring_core.modern.mjs"
+    }
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pmndrs/react-spring.git"
+  },
+  "homepage": "https://github.com/pmndrs/react-spring#readme",
+  "funding": {
+    "type": "opencollective",
+    "url": "https://opencollective.com/pmndrs/donate"
+  },
+  "keywords": [
+    "animated",
+    "animation",
+    "hooks",
+    "motion",
+    "react",
+    "spring",
+    "typescript",
+    "velocity"
+  ],
+  "license": "MIT",
+  "author": "Paul Henschel",
+  "maintainers": [
+    "Josh Ellis (https://github.com/joshuaellis)"
+  ],
+  "publishConfig": {
+    "provenance": true
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsdown",
+    "clean": "rm -rf .turbo && rm -rf node_modules && rm -rf dist",
+    "dev": "tsdown --watch",
+    "pack": "pnpm pack && mv *.tgz package.tgz"
+  },
+  "dependencies": {
+    "@react-spring/animated": "workspace:~",
+    "@react-spring/shared": "workspace:~",
+    "@react-spring/types": "workspace:~"
+  },
+  "devDependencies": {
+    "@react-spring/rafz": "workspace:~"
+  },
+  "peerDependencies": {
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  }
+}

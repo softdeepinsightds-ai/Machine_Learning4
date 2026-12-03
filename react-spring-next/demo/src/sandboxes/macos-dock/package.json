@@ -1,0 +1,32 @@
+{
+  "name": "MacOS Dock",
+  "version": "1.0.0",
+  "main": "src/index.tsx",
+  "description": "A MacOS-esque dock created in HTML with all the animations you'd expect!",
+  "keywords": [
+    "useSpringValue",
+    "useSpring",
+    "interpolation",
+    "useDrag",
+    "loop"
+  ],
+  "dependencies": {
+    "@react-spring/web": "*",
+    "@use-gesture/react": "10.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "sass": "1.105.2",
+    "typescript": "7.0.2",
+    "vite": "8.3.4"
+  }
+}

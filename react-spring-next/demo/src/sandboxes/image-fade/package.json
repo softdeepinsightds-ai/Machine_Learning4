@@ -1,0 +1,29 @@
+{
+  "name": "Image Fade",
+  "description": "Simple image fading illustrating mode: 'wait' on usePresenceList",
+  "keywords": [
+    "image",
+    "wait",
+    "usePresenceList",
+    "onRest"
+  ],
+  "version": "1.0.0",
+  "main": "src/index.tsx",
+  "dependencies": {
+    "@react-spring/web": "*",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "typescript": "7.0.2",
+    "vite": "8.3.4"
+  }
+}
