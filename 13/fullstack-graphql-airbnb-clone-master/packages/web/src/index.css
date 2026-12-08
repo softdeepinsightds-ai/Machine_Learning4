@@ -1,0 +1,23 @@
+@import "~antd/dist/antd.css";
+
+.app-nav {
+  align-items: center;
+  border-bottom: 1px solid #e8e8e8;
+  display: flex;
+  gap: 20px;
+  padding: 16px 24px;
+}
+
+.app-nav a {
+  color: #1890ff;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.app-nav a:hover {
+  text-decoration: underline;
+}
+
+.app-main {
+  padding: 24px;
+}
